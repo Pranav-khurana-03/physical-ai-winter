@@ -1,0 +1,5 @@
+# checkpoints and datasets
+*.pth
+data/
+.ipynb_checkpoints/
+__pycache__/
